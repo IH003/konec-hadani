@@ -111,6 +111,7 @@ section > .wrap { display: grid; gap: 18px; }
 .step { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 8px; align-content: start; }
 .step .k { font-size: .75rem; font-weight: 700; color: var(--lime-ink); letter-spacing: .06em; }
 .step p { font-size: .92rem; color: var(--muted); }
+.step a { color: var(--s1); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
 .figure { background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); padding: 16px; display: grid; gap: 10px; }
 .figure svg { width: 100%; height: auto; display: block; }
 .figure figcaption, .figure .cap { font-size: .82rem; color: var(--muted); }
@@ -242,6 +243,28 @@ footer b { color: var(--on-navy); font-size: 1.1rem; }
       <div class="step"><div class="k">1.0 · HOTOVO</div><h3>Funkční prototyp</h3><p>Odezva na každé jídlo, osobní model, ověření na reálných datech ze senzoru.</p></div>
       <div class="step"><div class="k">2.0 · 3 MĚSÍCE</div><h3>Data od lidí s diabetem</h3><p>Měření s uživateli Jídelního plánu, přeučení a ověření modelu.</p></div>
       <div class="step"><div class="k">3.0 · 1 ROK</div><h3>Doporučení v aplikaci</h3><p>Výběr jídla a přílohy podle vlastní odezvy přímo v aplikaci.</p></div>
+    </div>
+  </div>
+</section>
+<section id="zdroje">
+  <div class="wrap">
+    <div style="display:grid;gap:8px">
+      <div class="eyebrow">Zdroje dat</div>
+      <h2>Na jakých datech model stojí</h2>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="k">LIDÉ A GLUKÓZA</div><h3>BUT CGM</h3>
+        <p>Saclová L., Němcová A., Goldschmidt T., Králík M., Chlíbková D., Smital L., Smíšek R., Hubálek J.: <i>Brno University of Technology Continuous Glycaemia, ECG, Activity and Food Intake Database (BUT CGM)</i>, verze 1.0.0. PhysioNet, licence CC BY 4.0.</p>
+        <p>60 zdravých, převážně sportujících dospělých, asi 10 dní senzoru glukózy a podrobný jídelníček. Do modelu vstupuje 58 lidí a 2&nbsp;941 jídel.</p>
+        <p><a href="https://physionet.org/content/but-cgm/1.0.0/">physionet.org/content/but-cgm/1.0.0</a></p></div>
+      <div class="step"><div class="k">SLOŽENÍ JÍDEL</div><h3>NutriDatabáze.cz</h3>
+        <p>Česká databáze složení potravin, verze 11.26. Živiny potravin z jídelníčků a receptů.</p>
+        <p><a href="https://www.nutridatabaze.cz">nutridatabaze.cz</a></p></div>
+      <div class="step"><div class="k">SLOŽENÍ VÝROBKŮ</div><h3>Open Food Facts</h3>
+        <p>Otevřená databáze potravinářských výrobků. Výtah českých a slovenských výrobků (listopad 2026), licence ODbL.</p>
+        <p><a href="https://world.openfoodfacts.org">openfoodfacts.org</a></p></div>
+      <div class="step"><div class="k">PORCE A MENU</div><h3>Vlastní data týmu</h3>
+        <p>Tabulka skutečných porcí v různých typech podniků a ukázková menu na této stránce sestavil tým TechTeam.</p></div>
     </div>
   </div>
 </section>
